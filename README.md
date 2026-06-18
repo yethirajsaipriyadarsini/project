@@ -1,11 +1,8 @@
 users = []
 
 print(" WELCOME TO PYTHON BANK")
-
-# --- Added Functions ---
 def view_balance(user):
     print("Current Balance:", user["Balance"])
-
 def deposit(user):
     try:
         amount = int(input("Enter Deposit Amount: "))
@@ -32,8 +29,6 @@ def withdraw(user):
             print("Withdrawal amount must be positive!")
     except ValueError:
         print("Invalid input! Please enter a number.")
-
-# --- Main Program ---
 while True:
     print("\n1. Sign Up")
     print("2. Sign In")
